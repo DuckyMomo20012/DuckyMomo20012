@@ -18,11 +18,3 @@ you! 🤖"/>
 
 - Email (primary): tienvinh.duong4@gmail.com.
 - LinkedIn: [Dương Tiến Vinh](https://www.linkedin.com/in/duong-tien-vinh).
-
-## :crossed_swords: Activities:
-
-<p align="center">
-    <img
-    src="https://wakatime.com/share/@duckymomo20012/e8e15f75-bcf6-4111-85a6-be6d337a7891.svg"
-    height="80%" width="80%" alt="coding-activities" title="My Coding Activities"/>
-</p>
